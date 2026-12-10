@@ -1,61 +1,145 @@
-# Stow Privacy Policy
+# Stow: Save, Organize and Plan: Privacy Policy / Gizlilik Politikası
 
-**Effective date: November 17, 2026**
+[English](#english) · [Türkçe](#türkçe)
 
-Stow ("the app") is made by hickry.co, Istanbul. This policy explains what the app does with your information. In short: **Stow has no servers of its own, does not collect your data, does not track you and shows no ads.** Your library stays on your devices and in your own iCloud account.
+---
 
-## What Stow handles
+## English
 
-**Content you save.** Links, text, notes, photos, video and audio that you share to Stow, with the titles, notes, categories, summaries and thumbnails Stow creates for them. This is stored on your device. If iCloud sync is on, it is also stored in your private iCloud (CloudKit) storage, which is how it reaches your other Apple devices. We cannot see it.
+**Effective date:** December 10, 2026
 
-**Sign in with Apple.** When you sign in, Apple gives Stow your name and, if you choose to share it, your email address or Apple's private relay address. Stow stores your name and email on your device, and your name in iCloud key-value storage so your iPhone and Mac use the same name. The name is shown to people you share collections with, next to the items you add.
+Stow: Save, Organize and Plan ("the app") is made by hickry.co, Istanbul. This policy explains what information the app handles, how it is used, and the choices you have.
 
-**Shared collections.** When you share a collection, its items are stored in your iCloud and shared with the people you invite through Apple's CloudKit sharing. Those people can see the items, the name of whoever added them, and whether they were marked as seen, and can add and change items according to the permission you give them. Removing someone, or stopping the share, ends their access.
+**In short:** Stow has no servers of its own, does not collect your data, does not track you and shows no ads. Your library stays on your devices and in your own iCloud account.
 
-**Notifications about shared collections.** To tell someone that you added something, Stow on your device writes a small notice record to the app's public CloudKit database. It contains your name, the name of the collection, the kind of content (for example video or article), and a one-way hash that addresses it to the recipient. It does not contain the item itself, its link or its text. The recipient's device receives it as a push notification through Apple's push service. Your device deletes the notices it created after about two days. During that time, the collection name and your name are visible in the notice record to anyone who can read the app's public database and finds that record. Notifications can be turned off in Profile (iPhone) or Settings (Mac).
+### 1. Information the app handles
 
-**Links you save.** To title, classify and summarize a link, Stow on your device contacts the website you saved, in the same way a browser would, and reads the page. That request goes directly from your device to that website, not through us, and the website can see it as a normal visit.
+Everything below is entered, chosen or created by you while using the app, and is used only to provide the feature described.
 
-**Audio and video.** If you save audio or video, Stow can turn the speech in it into text on your device, using Apple's speech recognition, in order to write a summary. Saved media files stay on the device that saved them.
+- **Saved content:** links, text, notes, photos, video and audio you share to Stow, with their titles, categories, summaries, thumbnails and any custom preview image you choose.
+- **Sign in with Apple:** your name and, if you choose to share it, your email or Apple's private relay address, stored on your device. Your name is also kept in iCloud key-value storage and shown to people you share collections with.
+- **Link pages:** to title, classify and summarize a link, your device opens the page directly. The website sees it as a normal visit.
+- **Speech, summaries and translation:** processed on your device with Apple technologies. AI summaries are optional.
+- **Reminders:** shared-collection reminders and the weekly Sunday Recap, including its Live Activity.
+- **Diagnostics log:** a short technical log kept on your device. It may contain item or collection names, is never sent automatically, and can be cleared.
 
-**Summaries, categories and translation.** Stow uses Apple's on-device language technology (such as Apple Foundation Models, Natural Language and Translation, when your device supports them) to sort items, write short summaries and translate your own notes. This happens on your device.
+### 2. Permissions
 
-**Face ID and Touch ID.** Stow can ask for Face ID, Touch ID or your device passcode before showing Deleted Records. The check is done by your device. Stow never receives your biometric data.
+The app asks for a permission only for the feature that needs it. You can change permissions at any time in your device settings.
 
-**Diagnostics log.** Stow keeps a short technical log on your device to help find problems. It is not sent anywhere. It may contain item or collection names. You can read it in the Diagnostics screen and clear it, and you decide whether to share any part of it.
+| Permission | Why it is used |
+|---|---|
+| Notifications | Shared-collection updates, reminders and the Sunday Recap |
+| Face ID / Touch ID | Opening Deleted Records; biometric data is never visible to the app |
 
-## What Stow does not do
+### 3. Where your data is stored
 
-- It has no analytics, advertising or tracking software of any kind.
-- It does not sell, rent or share your information.
-- It does not send your content to any server operated by us.
-- It does not create profiles about you.
+- On your device.
+- In your private iCloud (CloudKit) storage when iCloud sync is on. We cannot access it.
+- Saved media files stay on the device that saved them.
 
-Apple processes data when you use its services, such as iCloud, Sign in with Apple and push notifications, under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+### 4. Sharing and third parties
 
-## Where your data is kept and for how long
+- **Shared collections:** people you invite can see the items, who added them and whether they were seen, and can add or change items according to the permission you give.
+- **Notice records:** to notify others, your device writes a record to the app's public CloudKit database with your name, the collection name, the content type and a one-way recipient hash, but not the item, its link or its text. Your device deletes these records after about two days; until then, anyone able to read that database could see your name and the collection name.
+- The app has no advertising, analytics or tracking software and no third-party SDKs. We do not sell or rent your information.
+- Apple provides services such as iCloud under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). Any party that receives user data through the app must protect it at least as well as this policy and Apple's App Review Guidelines require.
 
-Your library stays on your device and in your iCloud until you delete it. Stow can move items from Seen to Old Records, and delete old records, automatically after the time you choose in Profile (iPhone) or Settings (Mac). Items you delete are kept in Deleted Records for a limited time so you can restore them, then removed.
+### 5. Retention and deletion
 
-## Your choices and control
+- Your library is kept until you delete it.
+- Seen items can move to Old Records, and old records can be deleted, on the schedule you choose.
+- Deleted items stay in Deleted Records for a limited time, then are removed.
+- **Delete All Data** removes your library from the device and iCloud. **Delete Account** removes your account data and library from iCloud.
 
-- **Export** your library from Profile (iPhone) or Settings (Mac).
-- **Delete All Data** removes your library from the device and from iCloud.
-- **Delete Account** removes your account data and your library from iCloud.
-- **Turn off iCloud sync** to keep your library on one device only.
-- **Turn off notifications** for shared collections in the app, or in your device settings.
-- Manage who can access a shared collection from Profile, Shared Collections (iPhone) or the sidebar (Mac), or stop the share.
+### 6. Your choices and consent
 
-## Children
+- Export or import your library from Profile (iPhone) or Settings (Mac).
+- Turn off iCloud sync or notifications at any time.
+- Manage who can access a shared collection, or stop sharing.
+- To withdraw consent for a permission, turn it off in your device settings. For any privacy or deletion request, email [stow@hickry.co](mailto:stow@hickry.co).
 
-Stow is not directed at children under 13, and we do not knowingly collect information from children.
+### 7. Children
 
-## Changes to this policy
+The app is not directed at children under 13, and we do not knowingly collect information from children.
 
-If we change this policy, we will update the date above and publish the new version at this address. If a change is significant, we will also tell you in the app.
+### 8. Changes to this policy
 
-## Contact
+If this policy changes, we will publish the new version here and update the effective date.
 
-Questions about this policy: [open an issue](https://github.com/hickry-co/stow/issues) or visit [hickry.co](https://hickry.co).
+### 9. Support and contact
 
-Made with love, by hickry.co. Istanbul, 2026.
+Questions, bug reports and privacy requests: [stow@hickry.co](mailto:stow@hickry.co) · [hickry.co](https://hickry.co)
+
+---
+
+## Türkçe
+
+**Yürürlük tarihi:** 10 Aralık 2026
+
+Stow: Save, Organize and Plan ("uygulama") hickry.co (İstanbul) tarafından geliştirilmiştir. Bu politika, uygulamanın hangi bilgileri işlediğini, bunları nasıl kullandığını ve seçeneklerinizi açıklar.
+
+**Kısaca:** Stow'un kendine ait sunucusu yoktur; verilerinizi toplamaz, sizi takip etmez ve reklam göstermez. Arşiviniz cihazlarınızda ve kendi iCloud hesabınızda kalır.
+
+### 1. Uygulamanın işlediği bilgiler
+
+Aşağıdakilerin tamamını uygulamayı kullanırken siz girer, seçer veya oluşturursunuz; yalnızca ilgili özelliği sunmak için kullanılır.
+
+- **Kaydedilen içerik:** Stow'a paylaştığınız bağlantı, metin, not, fotoğraf, video ve ses ile bunların başlık, kategori, özet, küçük görsel ve seçtiğiniz özel önizleme görseli.
+- **Apple ile Giriş:** adınız ve paylaşmayı seçerseniz e-postanız veya Apple'ın gizli aktarma adresi cihazınızda saklanır. Adınız ayrıca iCloud anahtar-değer deposunda tutulur ve koleksiyon paylaştığınız kişilere gösterilir.
+- **Bağlantı sayfaları:** bir bağlantıyı adlandırmak, sınıflandırmak ve özetlemek için cihazınız sayfayı doğrudan açar. Site bunu normal bir ziyaret olarak görür.
+- **Konuşma, özet ve çeviri:** Apple teknolojileriyle cihazınızda işlenir. Yapay zekâ özetleri isteğe bağlıdır.
+- **Hatırlatmalar:** paylaşılan koleksiyon hatırlatmaları ve Canlı Etkinliği dahil haftalık Pazar Özeti.
+- **Tanılama günlüğü:** cihazınızda tutulan kısa teknik günlük. Kayıt veya koleksiyon adları içerebilir, kendiliğinden gönderilmez ve temizlenebilir.
+
+### 2. İzinler
+
+Uygulama bir izni yalnızca ona ihtiyaç duyan özellik için ister. İzinleri cihaz ayarlarından istediğiniz zaman değiştirebilirsiniz.
+
+| İzin | Kullanım amacı |
+|---|---|
+| Bildirimler | Paylaşılan koleksiyon güncellemeleri, hatırlatmalar ve Pazar Özeti |
+| Face ID / Touch ID | Silinen Kayıtlar'ı açmak; biyometrik veriler uygulamaya görünmez |
+
+### 3. Verileriniz nerede saklanır
+
+- Cihazınızda.
+- iCloud eşzamanlama açıkken özel iCloud (CloudKit) alanınızda. Biz erişemeyiz.
+- Kaydedilen medya dosyaları, kaydeden cihazda kalır.
+
+### 4. Paylaşım ve üçüncü taraflar
+
+- **Paylaşılan koleksiyonlar:** davet ettiğiniz kişiler kayıtları, kimin eklediğini ve görülüp görülmediğini görebilir; verdiğiniz izne göre ekleme ve değişiklik yapabilir.
+- **Bildirim kayıtları:** başkalarını haberdar etmek için cihazınız uygulamanın herkese açık CloudKit veritabanına adınızı, koleksiyon adını, içerik türünü ve alıcıya ait tek yönlü bir özet değerini yazar; kaydın kendisi, bağlantısı veya metni yazılmaz. Cihazınız bu kayıtları yaklaşık iki gün sonra siler; o süre içinde veritabanını okuyabilen biri adınızı ve koleksiyon adını görebilir.
+- Uygulamada reklam, analiz veya takip yazılımı ve üçüncü taraf SDK yoktur. Bilgilerinizi satmayız ve kiralamayız.
+- Apple, iCloud gibi hizmetleri [Apple Gizlilik Politikası](https://www.apple.com/legal/privacy/) kapsamında sunar. Uygulama üzerinden kullanıcı verisi alan her taraf, bu veriyi en az bu politikanın ve Apple App Review Guidelines'ın gerektirdiği düzeyde korumalıdır.
+
+### 5. Saklama ve silme
+
+- Arşiviniz siz silene kadar saklanır.
+- Görülen kayıtlar seçtiğiniz süre sonunda Eski Kayıtlar'a taşınabilir, eski kayıtlar silinebilir.
+- Silinen kayıtlar sınırlı bir süre Silinen Kayıtlar'da kalır, sonra kaldırılır.
+- **Tüm Verileri Sil** arşivinizi cihazdan ve iCloud'dan siler. **Hesabı Sil** hesap verilerinizi ve arşivinizi iCloud'dan siler.
+
+### 6. Seçenekleriniz ve onayınız
+
+- Arşivinizi Profil (iPhone) veya Ayarlar (Mac) bölümünden dışa ve içe aktarın.
+- iCloud eşzamanlamayı veya bildirimleri istediğiniz zaman kapatın.
+- Paylaşılan koleksiyona kimin erişebileceğini yönetin veya paylaşımı durdurun.
+- Bir izne verdiğiniz onayı geri çekmek için cihaz ayarlarından kapatın. Gizlilik veya silme talepleriniz için [stow@hickry.co](mailto:stow@hickry.co) adresine yazın.
+
+### 7. Çocuklar
+
+Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve çocuklardan bilerek bilgi toplamayız.
+
+### 8. Politika değişiklikleri
+
+Bu politika değişirse yeni sürümü burada yayımlar ve yürürlük tarihini güncelleriz.
+
+### 9. Destek ve iletişim
+
+Soru, hata bildirimi ve gizlilik talepleri: [stow@hickry.co](mailto:stow@hickry.co) · [hickry.co](https://hickry.co)
+
+---
+
+© 2026 hickry.co
